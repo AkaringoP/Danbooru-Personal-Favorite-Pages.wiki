@@ -48,6 +48,8 @@ A ticked folder stands for its pages:
 - **Export selected…** exports them, in the folder's order.
 - **Move to folder…** is off while a folder is ticked, as a folder cannot go into a folder.
 
+A folder's row or card ticks with `Ctrl`+click or `Shift`+click as a page's does; a click on its name opens it.
+
 The `▾` by the select-all box ticks the **Pages only** or the **Folders only** on view. It shows when the list page on view holds both.
 
 ## In the quick panel
