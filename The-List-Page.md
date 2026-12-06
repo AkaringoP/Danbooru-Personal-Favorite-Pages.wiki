@@ -43,7 +43,8 @@ If the list changed while you were dragging (a sync, another tab), the page stay
 
 Tick the rows, then use the bar that appears: **Remove selected**, **Move to folder…**, **Export selected…** (a Share file of just those) or **Clear**, which unticks them all.
 
-- `Shift`+click ticks every row from the last one you pressed. On a phone, with one row ticked, slide along the round marks.
+- `Ctrl`+click (`⌘`+click on a Mac) on a row or a card ticks or unticks it. Click anywhere but its links and buttons: `Ctrl`+click on a title still opens it in a new tab.
+- `Shift`+click, on a tick or a row, ticks every row from the last one you pressed. On a phone, with one row ticked, slide along the round marks.
 - The box at the top ticks the whole list page; **Select all N** then takes every match on every list page.
 - The `▾` beside it ticks **Pages only** or **Folders only**. It shows when the list page on view holds both.
 - Two or more always ask before they are removed, and the question says how many are on other list pages.
