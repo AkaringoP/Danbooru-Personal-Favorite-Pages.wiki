@@ -55,6 +55,8 @@ A tablet wider than 660 pixels gets the PC layout, with larger buttons for a fin
 | `Shift+L` | Any page¹ | Open the quick panel |
 | `q` | List page | Focus the filter (Danbooru's own "focus search box") |
 | `e` / `i` | List page | Export / Import |
+| `Ctrl`+click (`⌘`+click) | List page | Tick or untick a row (not on its links and buttons) |
+| `Shift`+click | List page | Tick the rows from the last one pressed |
 | `↑` `↓` | Quick panel | Pick a row |
 | `Enter` / `Shift+Enter` | Quick panel | Open / open in a new tab |
 | `→` / `←` | Quick panel | Into a folder / back out (while the filter is empty) |
