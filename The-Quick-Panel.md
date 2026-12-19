@@ -4,6 +4,7 @@ The quick panel opens your list over whatever page you are on, to jump to a save
 
 - `Shift+L`, or the **list button** next to the bookmark in the navbar.
 - On a phone, the list button is in Danbooru's menu (`☰`), and the panel slides in from the right as a drawer. See [Phones and Keyboard](Phones-and-Keyboard).
+- On a phone, you can also **double-tap the Danbooru logo** at the top left. A single tap still goes to the front page, a moment later. To turn this off, untick **Logo double tap** (*opens this panel*) at the foot of the panel.
 - On the upload page, `Shift+L` is Danbooru's own key (it docks the upload window), so use the navbar button there.
 
 ## Using it
