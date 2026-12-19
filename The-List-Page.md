@@ -1,4 +1,4 @@
-The list page shows everything you saved. It lives at `/favorite_pages`; open it from **Favorite Pages** in the navbar, the site map ("More »"), or the count on your profile page.
+The list page shows everything you saved. It lives at `/favorite_pages`; open it from **Favorite Pages** in the navbar (unless Settings hides it), **Manage** at the foot of the quick panel, the site map ("More »"), or the count on your profile page.
 
 Above the list are **New page**, **New folder**, **Export**, **Import** and **Help & Settings** (on a phone, in Danbooru's menu `☰`).
 
@@ -87,10 +87,12 @@ The names of the colours are those of Danbooru's default themes; a theme that dr
 | **Memo at the top of saved pages** | The memo band on a saved page. |
 | **Memo flags while tagging** | The flags on the upload page and the post edit form. |
 | **Quick save** | Double-click (or hold) the bookmark to save without the dialog. |
+| **Favorite Pages in the menu** | Whether the navbar shows the words **Favorite Pages**, the link to the list page, beside the bookmark and list buttons. Off, only the two buttons stay; open the list from **Manage** at the foot of the quick panel. |
 | **Latest page and date** | Whether forum topics and reports start with their "latest" box ticked. |
 | **Rows on a list page** | 20, 50 or 100. |
 | **NEW pages first in the panel** | Whether the quick panel lists the pages marked NEW again at its top. |
 | **Ask before removing a page** | Whether removing one page asks first. |
+| **Logo opens the panel on a phone** | Whether a double tap on the Danbooru logo opens the quick panel on a phone. Off, the logo goes to the front page at once. |
 | **Sync through GitHub** | See [Sync through GitHub](Sync-through-GitHub). |
 
 The order and the view you last picked are remembered without a setting.
