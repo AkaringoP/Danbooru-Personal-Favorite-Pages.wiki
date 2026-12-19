@@ -12,8 +12,10 @@ Everything sits in Danbooru's menu (`☰`):
 |---|---|
 | **Bookmark** | Opens the save dialog. **Hold it for a second** to quick save. |
 | **List button** | Slides the quick panel in from the right. |
-| **Favorite Pages** | Opens the list page. |
+| **Favorite Pages** | Opens the list page. **Favorite Pages in the menu** in Settings hides it; the list then opens from **Manage** at the foot of the panel. |
 | **New page**, **New folder**, **Export**, **Import**, **Help & Settings** | On the list page, under **Favorite Pages**. An empty list also offers **New page** and **Import** in the page itself. |
+
+To open the quick panel without the menu, **double-tap the Danbooru logo** at the top left. A single tap still goes to the front page, after a short wait for a second tap.
 
 ### The list page
 
@@ -34,6 +36,7 @@ With cards ticked, the line above the list turns into the count (`2 / 11`) with 
 
 ### The quick panel
 
+- **Double-tap the Danbooru logo** to open it without the menu. **Logo double tap** (*opens this panel*) at its foot, between **Close** and **Manage**, turns that off (the logo then goes to the front page at once) and back on.
 - It is a drawer on the right edge. **Swipe it to the right**, press **Back** or **Close**, or tap beside it, to close it.
 - Inside a folder, **Back** comes out of the folder first.
 - The filter is on a line of its own, with the order chips under it.
@@ -70,7 +73,7 @@ The keys also show in Danbooru's own keyboard shortcuts window (`?`), under **Fa
 
 ### How the keys behave
 
-- **They do nothing while you type** in a text box, and nothing while one of Danbooru's modal windows (such as its `?` shortcuts window) is open.
+- **They do nothing while you type** in a text box, and nothing while one of Danbooru's modal windows is open.
 - **While a window of the script is open**, Danbooru's shortcuts are held back, so a letter typed in a memo never runs one. `Tab` stays inside the window.
 - **Korean and other input methods**: the keys go by their place on the keyboard, so `Shift+B` works whatever the input language.
 - **`Enter` and `Space`** press the button that has the focus, as everywhere. A question (Remove? Discard?) answers **no** on `Esc`.
