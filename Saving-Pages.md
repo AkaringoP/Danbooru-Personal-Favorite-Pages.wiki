@@ -52,7 +52,7 @@ Anything worth opening again can be saved. A few kinds of page are refused, with
 | `Account security pages are not saved.` | Password, email, API keys and the like. |
 | `Writing and editing forms are not saved.` | Edit forms change with what they edit. The upload page and the message composer can be saved. |
 | `This page carries a one-time token.` | A link that works once. |
-| `This is an error page.` | Danbooru answered with an error. |
+| `This is an error page.` | Danbooru answered with an error. Pages other userscripts draw over Danbooru's "page not found" page can be saved: MistypedTagFixer's typo list (`/typo_list`) and HighlightImportantTags' admin page (`/important_tags`). |
 | `This is the Favorite Pages list itself.` | |
 | `Open Favorite Pages and use New to save API addresses.` | You are looking at a JSON or XML document. Add its address with **New page** instead. |
 | `Not a valid URL.` | The URL field does not hold an address. |
