@@ -19,6 +19,7 @@ Once a day, when you open the list page, it asks Danbooru about what your saved 
 - **Stale** (a chip by the filter) keeps just the pages that need a look: faded, struck through or aliased. A folder's row says how many it holds.
 - **After a check**, a line above the list names the pages that newly need a look, and what moved on its own, until you dismiss it or leave the page.
 - **A page saved, edited or moved since the day's check**, or brought in by a sync, is asked about the next time you open the list page or the quick panel, whatever the day (at once, if a sync brings it in while one of them is open).
+- **A BUR still pending** (**PENDING**, or **2 PENDING** on a topic) is asked about again an hour after its last check, when you open the list page or the quick panel, so the label changes soon after the request is approved or rejected.
 
 ### Aliased tags and merged artists
 
@@ -99,7 +100,7 @@ The script asks Danbooru only for small JSON answers, and asks no other site any
 
 | Request | When |
 |---|---|
-| **Daily checks** | Once a day when the list page opens: a few requests for each kind of saved page, many pages to a request. Pages never checked on this device are asked about when the list page or the quick panel opens. |
+| **Daily checks** | Once a day when the list page opens: a few requests for each kind of saved page, many pages to a request. Pages never checked on this device are asked about when the list page or the quick panel opens, and pages with a pending BUR at most once an hour. |
 | **Watched pages** | When the list page or the quick panel opens: each watched page at most once every 10 minutes, one request a second across all your tabs. One more when you turn a watch on, and one when you open a watched page, to note the newest item you saw. |
 | **Forum topics** | With the watches: one request for all saved topics (a few, past about 500), at most once every 10 minutes. |
 | **Memo flags and watched artists** | The names of saved artists and the categories of tags with memos, each remembered for a week. |
