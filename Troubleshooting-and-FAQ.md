@@ -103,7 +103,7 @@ Dragging works in **Custom order** only. Pinned pages and the rest each keep to 
 No, unless you turn sync on; then it goes, encrypted, to two Gists in your own GitHub account. Otherwise the script talks only to Danbooru, for small answers about your saved pages. See [What is asked of Danbooru](Changes-and-New-Items#what-is-asked-of-danbooru).
 
 **Does it slow Danbooru down, or risk my account?**
-The checks are few and batched: a handful of requests once a day, and one a second at most for watched pages, only while the list page or the panel is open. They are ordinary reads with your login, as the site's own pages make.
+The checks are few and batched: a handful of requests once a day (a pending BUR at most once an hour), and one a second at most for watched pages, only while the list page or the panel is open. They are ordinary reads with your login, as the site's own pages make.
 
 **Can two people use it in one browser?**
 Yes. Each Danbooru account that logs in has a list of its own, and none can see another's.
