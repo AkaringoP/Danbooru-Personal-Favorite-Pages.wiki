@@ -79,6 +79,8 @@ Things to know:
 | `This list puts your account first. To watch its new items, save this list without current_user_first.` | A users list. |
 | `Danbooru does not list this page newest first, so it cannot be watched.` | Danbooru's answer was not in the order a watch needs. |
 | `Danbooru gave no name for this artist, so its posts cannot be watched.` | The artist entry is gone or hidden. |
+| `This account may not see this page on Danbooru (HTTP 403), so it cannot be watched.` | Danbooru does not show this page to your account. |
+| `Danbooru refused this search (HTTP 422): too many tags for this account, or a value it cannot read. It cannot be watched as it is.` | The search has more tags than your account may search at once (three below Gold), or a value Danbooru cannot read. Shorten or fix the search. |
 | `Danbooru could not be asked. Try again later.` / `Danbooru could not be asked (HTTP 500). Try again later.` | The request failed. Check the connection, or wait if Danbooru is having trouble. |
 | `This page changed meanwhile. Try again.` | The entry was edited or removed while the watch was being turned on. |
 
